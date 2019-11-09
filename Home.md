@@ -8,10 +8,10 @@ Columns= 11
 ## 3. What does the drv variable describe? Read the help for ?mpg to find out
 
 ## 4. Make a scatterplot of hwy vs cyl
-![](C:\Users\ADMIN\Pictures\Screenshots)
+https://github.com/ShamimRashid/R_learning/issues/2#issue-520509529
 ## 5. What happens if you make a scatterplot of class vs drv? Why is the plot not useful?
-It generates an empty graph, which is not useful
 
+https://github.com/ShamimRashid/R_learning/issues/3#issue-520509769
 
 # 3.3.1 Exercises
 What’s gone wrong with this code? Why are the points not blue?

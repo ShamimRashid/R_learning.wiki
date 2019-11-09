@@ -1,13 +1,20 @@
 #  3.2.4 Exercises
-## Run ggplot(data = mpg). What do you see?
+## 1. Run ggplot(data = mpg). What do you see?
 ![](C:\Users\ADMIN\Pictures\Screenshots)
 
-## How many rows are in mpg? How many columns?
+## 2. How many rows are in mpg? How many columns?
 Rows= 234
 Columns= 11
-## What does the drv variable describe? Read the help for ?mpg to find out
+## 3. What does the drv variable describe? Read the help for ?mpg to find out
 
-## Make a scatterplot of hwy vs cyl
+## 4. Make a scatterplot of hwy vs cyl
 ![](C:\Users\ADMIN\Pictures\Screenshots)
-## What happens if you make a scatterplot of class vs drv? Why is the plot not useful?
+## 5. What happens if you make a scatterplot of class vs drv? Why is the plot not useful?
 It generates an empty graph, which is not useful
+
+
+# 3.3.1 Exercises
+What’s gone wrong with this code? Why are the points not blue?
+
+ggplot(data = mpg) + 
+  geom_point(mapping = aes(x = displ, y = hwy, color = "blue"))

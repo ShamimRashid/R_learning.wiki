@@ -1,6 +1,6 @@
 #  3.2.4 Exercises
 ## 1. Run ggplot(data = mpg). What do you see?
-![](C:\Users\ADMIN\Pictures\Screenshots)
+(/Screenshots/ggplot empty.PNG)
 
 ## 2. How many rows are in mpg? How many columns?
 Rows= 234
